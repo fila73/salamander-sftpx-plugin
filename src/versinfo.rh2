@@ -18,16 +18,17 @@
 // look at shared\versinfo.rc
 
 #define VERSINFO_MAJOR       2
-#define VERSINFO_MINORA      0
+#define VERSINFO_MINORA      2
 #define VERSINFO_MINORB      0
 
 #include "spl_vers.h" // Extract version and build numbers.
 
-// "beta" label in plugin version (SFTP only, does not change shared spl_vers.h)
-#undef VERSINFO_BETAVERSION_TXT
-#undef VERSINFO_BETAVERSION_TXT_NO_PLATFORM
-#define VERSINFO_BETAVERSION_TXT " beta (" SAL_VER_PLATFORM ")"
-#define VERSINFO_BETAVERSION_TXT_NO_PLATFORM " beta"
+// Release version: always show all three components (2.2.0), the shared spl_vers.h
+// drops a zero patch component ("2.2"), which would be ambiguous for the plugin.
+#undef VERSINFO_VERSION
+#undef VERSINFO_VERSION_NO_PLATFORM
+#define VERSINFO_VERSION VERSINFO_xstr(VERSINFO_MAJOR) "." VERSINFO_xstr(VERSINFO_MINORA) "." VERSINFO_xstr(VERSINFO_MINORB) " (" SAL_VER_PLATFORM ")"
+#define VERSINFO_VERSION_NO_PLATFORM VERSINFO_xstr(VERSINFO_MAJOR) "." VERSINFO_xstr(VERSINFO_MINORA) "." VERSINFO_xstr(VERSINFO_MINORB)
 
 #define VERSINFO_COPYRIGHT   "Copyright © 2026 Dupl3xx"
 #define VERSINFO_COMPANY     "Dupl3xx"
