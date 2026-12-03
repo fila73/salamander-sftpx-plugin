@@ -904,16 +904,9 @@ CPluginInterfaceForMenuExt::ExecuteMenuItem(CSalamanderForOperationsAbstract* sa
 BOOL WINAPI
 CPluginInterfaceForMenuExt::HelpForMenuItem(HWND parent, int id)
 {
-    int helpID = 0;
-    switch (id)
-    {
-    case MENUCMD_ENTERDISKPATH:
-        helpID = IDH_ENTERDISKPATH;
-        break;
-    }
-    if (helpID != 0)
-        SalamanderGeneral->OpenHtmlHelp(parent, HHCDisplayContext, helpID, FALSE);
-    return helpID != 0;
+    // every plugin menu item opens the introduction topic of the plugin help
+    SalamanderGeneral->OpenHtmlHelp(parent, HHCDisplayContext, IDH_INTRO, FALSE);
+    return TRUE;
 }
 
 void WINAPI

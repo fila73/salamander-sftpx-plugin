@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>Introduction</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="../salamander_help.css" />
+<link rel="stylesheet" type="text/css" href="../salamander_help_shared.css" />
+</head>
+
+<body>
+<div id="help_page">
+<div class="header">Open Salamander: Plugins: SFTPX: Introduction</div>
+<div class="page">
+<h1>SFTPX &ndash; SFTP/SCP plugin for Open Salamander</h1>
+<p>SFTPX is a file-system plugin that lets you browse, copy, edit and manage files on remote
+servers over <b>SFTP</b> and <b>SCP</b> (both run inside an encrypted SSH connection) directly in the
+Open Salamander panels, just like local disks. This help describes version 2.2.0.</p>
+<h2>Highlights</h2>
+<ul>
+<li>Password, private key (OpenSSH/PEM and PuTTY <code>.ppk</code>) and keyboard-interactive (2FA) authentication.</li>
+<li>Host key verification against a <code>known_hosts</code> file.</li>
+<li>Several independent connections at the same time (one per panel or tab), background transfers with
+progress windows, resume of interrupted transfers.</li>
+<li>Edit files on the server (F4), execute files and commands on the server, fast server-side directory size.</li>
+<li>Optional custom <code>sftp-server</code> command (for example under <code>sudo</code>).</li>
+</ul>
+<h2>Connecting</h2>
+<ol>
+<li>Open the <b>Change Drive</b> menu (<b>Alt+F1</b> for the left panel, <b>Alt+F2</b> for the right panel) and choose <b>SFTP</b>.</li>
+<li>Fill in the login dialog (see <a href="using_connecting.htm">Connecting to a Server</a>).
+Step-by-step instructions for passwords and keys are in <a href="credentials_guide.htm">Credentials: Passwords and SSH Keys</a>.</li>
+<li>On the first connection to a server confirm its host key
+(see <a href="credentials_hostkey.htm">Host Key Verification</a>).</li>
+</ol>
+<p>The plugin's file system name is <code>sftpx:</code>, so it can be installed side by side with a different plugin
+that uses the name <code>sftp:</code>.</p>
+<p>See <a href="ms-its:salamand.chm::/hh/salamand/plugins_using.htm">Using Plugins</a>
+in the Open Salamander help for general information about plugins.</p>
+</div>
+<div class="footer">&#169; 2026 Dupl3xx &amp; contributors</div>
+</div>
+</body>
+</html>

@@ -137,6 +137,31 @@ MSBuild src\vcxproj\sftp.vcxproj /p:Configuration=Release /p:Platform=x64
 
 Výstup je v `build\Release_x64\` (`sftpx.spl`, `lang\english.slg`, `lang\czech.slg`). Plugin je linkovaný se statickým CRT (`/MT`) a `libssh2` je zabudovaná, takže potřebuje jen `libcrypto-3-x64.dll` z Open Salamandera.
 
+### Verze
+
+Aktuální vydání je **2.2.0**. Verze se nastavuje v `srcersinfo.rh2` (`VERSINFO_MAJOR`/`MINORA`/`MINORB`) a zobrazuje se jako `2.2.0 (x64)` ve vlastnostech souboru `sftpx.spl` i ve správci pluginů Open Salamandera.
+
+### Sestavení nápovědy
+
+Nápověda (anglická a česká) je v `src\help\english` a `src\help\czech` (projekty HTML Help Workshop `sftpx.hhp`). Obě se zkompilují příkazem
+
+```powershell
+src\help\compile.bat
+```
+
+Potřebuje HTML Help Workshop (`hhc.exe` v `%ProgramFiles(x86)%\HTML Help Workshop` nebo `%LOCALAPPDATA%\Programs\HTML Help Workshop`) a vytvoří `build\Release_x64\help\english\sftpx.chm` a `build\Release_x64\help\czech\sftpx.chm`. Soubory `.chm` jsou výstup sestavení a do repozitáře se neukládají. Plugin otevírá nápovědu přes `OpenHtmlHelp` a `SetHelpFileName("sftpx.chm")`; Open Salamander ji hledá ve vlastní složce `help\<jazyk>\` (jazyk se bere z aktivního `.slg`, záložně `english`). Nápovědu otevře tlačítko Nápověda v přihlašovacím dialogu (a klávesa F1).
+
+### Struktura instalačního balíčku
+
+```
+sftpx  sftpx.spl
+  lang\english.slg, czech.slg
+  help\english\sftpx.chm, help\czech\sftpx.chm
+  README.md, README_CZ.md, LICENSE
+```
+
+Složku `sftpx` zkopírujte do složky `plugins` Open Salamandera a obsah `sftpx\help\english` a `sftpx\help\czech` sloučte do složek `help\english` a `help\czech` přímo v Open Salamanderu (tam `OpenHtmlHelp` soubor `.chm` hledá). Dřívější zip balíčky měly `sftpx.spl` v kořeni archivu.
+
 ---
 
 ## Licence a poděkování

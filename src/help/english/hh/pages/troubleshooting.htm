@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>Troubleshooting</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="../salamander_help.css" />
+<link rel="stylesheet" type="text/css" href="../salamander_help_shared.css" />
+</head>
+
+<body>
+<div id="help_page">
+<div class="header">Open Salamander: Plugins: SFTPX: Troubleshooting</div>
+<div class="page">
+<h1>Troubleshooting</h1>
+<dl>
+<dt>Authentication failed</dt>
+<dd>Check the user name and password. With a key: is the public key in the <code>~/.ssh/authorized_keys</code> of
+<i>that</i> user, is the passphrase in the <b>Password</b> field, and are the permissions of <code>~</code> (not writable by others),
+<code>~/.ssh</code> (700) and <code>authorized_keys</code> (600) correct? The server log
+(<code>journalctl -u ssh</code> or <code>/var/log/auth.log</code>) usually names the reason.</dd>
+<dt>.ppk key is encrypted - enter the key passphrase in the Password field</dt>
+<dd>Type the key passphrase into the <b>Password</b> field.</dd>
+<dt>Unsupported .ppk key type, or Argon2 not supported</dt>
+<dd>Only RSA and ed25519 <code>.ppk</code> keys are supported. Export the key from PuTTYgen
+(<b>Conversions | Export OpenSSH key</b>) or generate a new key.</dd>
+<dt>Key authentication fails with an OpenSSH key</dt>
+<dd>Convert a copy to PEM: <code>ssh-keygen -p -m PEM -f keyfile</code>.</dd>
+<dt>Server host key has CHANGED</dt>
+<dd>See <a href="credentials_hostkey.htm">Host Key Verification</a>.</dd>
+<dt>The server does not allow SFTP</dt>
+<dd>Choose the protocol <b>SCP</b> or tick <b>Allow fallback SCP</b>.</dd>
+<dt>Non-ASCII file names look wrong</dt>
+<dd>Change <b>File name encoding</b> on the <b>SSH</b> page of the advanced options.</dd>
+</dl>
+</div>
+<div class="footer">&#169; 2026 Dupl3xx &amp; contributors</div>
+</div>
+</body>
+</html>

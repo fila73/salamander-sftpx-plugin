@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="cs" lang="cs">
+<head>
+<title>Příkazy na serveru a sudo</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="../salamander_help.css" />
+<link rel="stylesheet" type="text/css" href="../salamander_help_shared.css" />
+</head>
+
+<body>
+<div id="help_page">
+<div class="header">Open Salamander: Plugins: SFTPX: Příkazy na serveru a sudo</div>
+<div class="page">
+<h1>Příkazy na serveru a sudo</h1>
+<h2>Příkazy v nabídce pluginu</h2>
+<p>Tyto příkazy najdete v nabídce <b>Plugins</b> Open Salamandera, v podnabídce tohoto pluginu
+(texty příkazů jsou v nabídce zatím anglicky):</p>
+<ul>
+<li><b>Execute (server)</b> &ndash; spustí označený soubor na serveru.</li>
+<li><b>Edit File (server)</b> (F4) &ndash; upraví soubor lokálně a nahraje ho zpět.</li>
+<li><b>Calculate Size (server)</b> (Ctrl+Shift+F10, také mezerník na adresáři) &ndash; rychlý výpočet velikosti
+na serveru pomocí <code>du</code>, s dialogem průběhu, který lze zrušit.</li>
+<li><b>Synchronize Directory...</b> (viz <a href="using_files.htm">Práce se soubory</a>), <b>Zobrazit přenosy...</b> a <b>Disconnect</b>.</li>
+</ul>
+<h2>Spouštění souborů a příkazů</h2>
+<p>Je-li zapnutá volba <b>Spouštět soubory s právem (+x) na serveru při stisku Enter</b> (stránka <b>SFTP</b> pokročilých voleb),
+stisk Enter na spustitelném souboru jej spustí na serveru a jeho výstup zobrazí v okně konzole s tlačítkem Storno.
+Ostatní soubory se otevřou lokálně jako obvykle. Příkazy zadané do příkazové řádky Open Salamandera, zatímco je v panelu
+zobrazen server, se provedou na serveru.</p>
+<h2>Vlastní SFTP server (sudo, jiný uživatel)</h2>
+<p>Pole <b>SFTP server</b> (stránka <b>SFTP</b> pokročilých voleb) umožňuje spustit serverovou část protokolu SFTP
+vlastním příkazem. Nechte ho prázdné, chcete-li použít standardní podsystém SFTP. Příklady:</p>
+<ul>
+<li>Práce jako root při přihlášení běžným uživatelem: <code>sudo /usr/lib/openssh/sftp-server</code>
+nebo <code>sudo su -c /usr/lib/openssh/sftp-server</code>.</li>
+<li>Práce jako servisní uživatel: <code>sudo -u www-data /usr/lib/openssh/sftp-server</code>.</li>
+<li>Nestandardní umístění: <code>/usr/syno/sbin/sftp-server</code> (Synology),
+<code>/usr/libexec/sftp-server</code> (QNAP/BSD/macOS), <code>/usr/lib/ssh/sftp-server</code> (OpenWrt).</li>
+<li>S přepínači: <code>/usr/lib/openssh/sftp-server -u 0022</code> (umask).</li>
+</ul>
+<p>Předpona <code>sudo</code>/<code>su</code> se použije i pro příkazy spouštěné z příkazové řádky. Uživatel musí mít
+povoleno spustit příkaz přes sudo bez dotazu na heslo.</p>
+</div>
+<div class="footer">&#169; 2026 Dupl3xx &amp; contributors</div>
+</div>
+</body>
+</html>

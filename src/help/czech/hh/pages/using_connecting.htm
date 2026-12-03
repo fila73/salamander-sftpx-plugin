@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="cs" lang="cs">
+<head>
+<title>Připojení k serveru</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="../salamander_help.css" />
+<link rel="stylesheet" type="text/css" href="../salamander_help_shared.css" />
+</head>
+
+<body>
+<div id="help_page">
+<div class="header">Open Salamander: Plugins: SFTPX: Připojení k serveru</div>
+<div class="page">
+<h1>Připojení k serveru</h1>
+<p>Přihlašovací dialog má vlevo strom kategorií. Stránky <b>Connection</b> a <b>Saved connections</b>
+jsou vidět vždy; po zaškrtnutí volby <b>Pokročilé volby</b> přibudou stránky <b>Directories</b>, <b>SSH</b> a
+<b>SFTP</b>. (Názvy stránek ve stromu zůstávají v angličtině.)</p>
+<h2>Stránka Connection</h2>
+<dl>
+<dt>Hostitel</dt><dd>Název nebo IP adresa serveru.</dd>
+<dt>Číslo portu</dt><dd>Port TCP serveru SSH; je-li prázdný, použije se 22.</dd>
+<dt>Uživatelské jméno</dt><dd>Účet na serveru.</dd>
+<dt>Heslo</dt><dd>Heslo k účtu. <b>Používáte-li soubor soukromého klíče, je v tomto poli místo toho heslo
+ke klíči (passphrase)</b>; u klíče bez hesla ho nechte prázdné. Tlačítko s okem vedle pole zobrazí nebo skryje
+napsaný text.</dd>
+<dt>Soubor privátního klíče</dt><dd>Cesta k soukromému klíči; tlačítko <b>...</b> otevře výběr souboru. Pro ověření heslem
+nechte pole prázdné. Viz <a href="credentials_guide.htm">Přihlašovací údaje: hesla a klíče SSH</a>.</dd>
+<dt>Přenosový protokol</dt><dd><b>SFTP</b> (výchozí) nebo <b>SCP</b>.</dd>
+<dt>Povolit záložní SCP</dt><dd>Pokud server neposkytuje podsystém SFTP, plugin automaticky přepne na SCP.</dd>
+</dl>
+<h2>Pokročilé stránky</h2>
+<dl>
+<dt>Directories</dt><dd>Výchozí vzdálený adresář, který se otevře po přihlášení.</dd>
+<dt>SSH</dt><dd>Komprese přenosu (zlib) a kódování názvů souborů (Auto/UTF-8, UTF-8, nebo Vypnuto =
+bez převodu). Šifry a výměna klíčů se vyjednávají automaticky.</dd>
+<dt>SFTP</dt><dd>Vlastní příkaz SFTP serveru (viz <a href="using_commands.htm">Příkazy na serveru a sudo</a>)
+a volba spouštět při stisku Enter soubory s právem spuštění (+x) na serveru.</dd>
+</dl>
+<h2>Uložená připojení</h2>
+<p>Tlačítkem <b>Uložit...</b> uložíte aktuální nastavení jako pojmenované připojení. Na stránce <b>Saved connections</b>
+můžete připojení vytvářet (<b>Nové</b>), <b>Upravit</b>, <b>Smazat</b> a <b>Přejmenovat</b>, třídit do složek
+(<b>Nová složka</b>) a jedno označit jako výchozí (<b>Nastavit jako výchozí</b>). Nechcete-li heslo ukládat,
+uložte připojení s prázdným polem hesla a heslo zadejte při každém přihlášení.</p>
+<p>Jsou-li prázdné heslo i soubor klíče, tlačítko <b>Přihlásit</b> ponechá dialog otevřený a přesune kurzor do pole hesla.</p>
+<h2>Opuštění panelu</h2>
+<p>Při změně disku v panelu, který zobrazuje server, se plugin může zeptat, zda se má spojení <b>odpojit</b>,
+<b>ponechat</b> na pozadí (zůstane živé a lze se k němu vrátit z nabídky Změna disku), nebo <b>zrušit</b> akci.
+Volbu si lze zapamatovat.</p>
+</div>
+<div class="footer">&#169; 2026 Dupl3xx &amp; contributors</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>Server Commands and sudo</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="../salamander_help.css" />
+<link rel="stylesheet" type="text/css" href="../salamander_help_shared.css" />
+</head>
+
+<body>
+<div id="help_page">
+<div class="header">Open Salamander: Plugins: SFTPX: Server Commands and sudo</div>
+<div class="page">
+<h1>Server Commands and sudo</h1>
+<h2>Plugin menu commands</h2>
+<p>These commands are in the Open Salamander <b>Plugins</b> menu, in the submenu of this plugin:</p>
+<ul>
+<li><b>Execute (server)</b> &ndash; runs the focused file on the server.</li>
+<li><b>Edit File (server)</b> (F4) &ndash; edits the file locally and uploads it back.</li>
+<li><b>Calculate Size (server)</b> (Ctrl+Shift+F10, also Spacebar on a directory) &ndash; fast size computation
+on the server using <code>du</code>, with a cancelable progress dialog.</li>
+<li><b>Synchronize Directory...</b> (see <a href="using_files.htm">Working with Files</a>), <b>Show Transfers...</b> and <b>Disconnect</b>.</li>
+</ul>
+<h2>Executing files and commands</h2>
+<p>If the option <b>Execute files with (+x) permission on server on Enter</b> is on (page <b>SFTP</b> of the advanced options),
+pressing Enter on an executable file runs it on the server and shows its output in a console window with a Cancel button.
+Other files open locally as usual. Commands typed into the Open Salamander command line while a server is shown
+are executed on the server.</p>
+<h2>Custom SFTP server (sudo, other user)</h2>
+<p>The field <b>SFTP server</b> (page <b>SFTP</b> of the advanced options) lets you start the server side of the SFTP
+protocol with a custom command. Leave it empty to use the standard SFTP subsystem. Examples:</p>
+<ul>
+<li>Work as root while logging in as a normal user: <code>sudo /usr/lib/openssh/sftp-server</code>
+or <code>sudo su -c /usr/lib/openssh/sftp-server</code>.</li>
+<li>Work as a service user: <code>sudo -u www-data /usr/lib/openssh/sftp-server</code>.</li>
+<li>Non-standard locations: <code>/usr/syno/sbin/sftp-server</code> (Synology),
+<code>/usr/libexec/sftp-server</code> (QNAP/BSD/macOS), <code>/usr/lib/ssh/sftp-server</code> (OpenWrt).</li>
+<li>With options: <code>/usr/lib/openssh/sftp-server -u 0022</code> (umask).</li>
+</ul>
+<p>The <code>sudo</code>/<code>su</code> prefix is also applied to commands executed from the command line. The user must be allowed
+to run the command via sudo without a password prompt.</p>
+</div>
+<div class="footer">&#169; 2026 Dupl3xx &amp; contributors</div>
+</div>
+</body>
+</html>

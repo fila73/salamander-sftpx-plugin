@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="cs" lang="cs">
+<head>
+<title>Úvod</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="../salamander_help.css" />
+<link rel="stylesheet" type="text/css" href="../salamander_help_shared.css" />
+</head>
+
+<body>
+<div id="help_page">
+<div class="header">Open Salamander: Plugins: SFTPX: Úvod</div>
+<div class="page">
+<h1>SFTPX &ndash; plugin SFTP/SCP pro Open Salamander</h1>
+<p>SFTPX je souborový plugin (file system), který umožňuje procházet, kopírovat, upravovat a spravovat soubory na
+vzdálených serverech přes <b>SFTP</b> a <b>SCP</b> (obojí běží uvnitř šifrovaného spojení SSH) přímo v panelech
+Open Salamandera, stejně jako na místních discích. Tato nápověda popisuje verzi 2.2.0.</p>
+<h2>Hlavní vlastnosti</h2>
+<ul>
+<li>Ověření heslem, soukromým klíčem (OpenSSH/PEM a PuTTY <code>.ppk</code>) a metodou keyboard-interactive (2FA).</li>
+<li>Kontrola otisku klíče serveru proti souboru <code>known_hosts</code>.</li>
+<li>Více nezávislých spojení současně (po jednom na panel nebo záložku), přenosy na pozadí s okny průběhu,
+pokračování přerušených přenosů.</li>
+<li>Úprava souborů na serveru (F4), spouštění souborů a příkazů na serveru, rychlý výpočet velikosti adresáře na serveru.</li>
+<li>Volitelný vlastní příkaz <code>sftp-server</code> (například pod <code>sudo</code>).</li>
+</ul>
+<h2>Připojení</h2>
+<ol>
+<li>Otevřete nabídku <b>Změna disku</b> (<b>Alt+F1</b> pro levý panel, <b>Alt+F2</b> pro pravý panel) a vyberte <b>SFTP</b>.</li>
+<li>Vyplňte přihlašovací dialog (viz <a href="using_connecting.htm">Připojení k serveru</a>).
+Podrobný postup pro hesla a klíče je v kapitole <a href="credentials_guide.htm">Přihlašovací údaje: hesla a klíče SSH</a>.</li>
+<li>Při prvním připojení k serveru potvrďte otisk jeho klíče
+(viz <a href="credentials_hostkey.htm">Ověření klíče serveru</a>).</li>
+</ol>
+<p>Souborový systém pluginu se jmenuje <code>sftpx:</code>, takže jej lze nainstalovat souběžně s jiným pluginem,
+který používá název <code>sftp:</code>.</p>
+<p>Obecné informace o pluginech najdete v nápovědě Open Salamandera v kapitole
+<a href="ms-its:salamand.chm::/hh/salamand/plugins_using.htm">Používání pluginů</a>.</p>
+</div>
+<div class="footer">&#169; 2026 Dupl3xx &amp; contributors</div>
+</div>
+</body>
+</html>

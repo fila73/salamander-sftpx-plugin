@@ -1,0 +1,107 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD>
+<BODY>
+<OBJECT type="text/site properties">
+</OBJECT>
+<UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="authorized_keys">
+		<param name="Name" value="Pøihlašovací údaje: hesla a klíèe SSH">
+		<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Dvoufázové ovìøení">
+		<param name="Name" value="Pøihlašovací údaje: hesla a klíèe SSH">
+		<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Heslo">
+		<param name="Name" value="Pøihlašovací údaje: hesla a klíèe SSH">
+		<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Keyboard-interactive">
+		<param name="Name" value="Pøihlašovací údaje: hesla a klíèe SSH">
+		<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Klíè serveru">
+		<param name="Name" value="Ovìøení klíèe serveru">
+		<param name="Local" value="hh\pages\credentials_hostkey.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Konflikty souborù">
+		<param name="Name" value="Dialog konfliktu souborù">
+		<param name="Local" value="hh\pages\dlgboxes_conflict.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Otisk klíèe">
+		<param name="Name" value="Ovìøení klíèe serveru">
+		<param name="Local" value="hh\pages\credentials_hostkey.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Ovìøení">
+		<param name="Name" value="Pøihlašovací údaje: hesla a klíèe SSH">
+		<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="PuTTY .ppk">
+		<param name="Name" value="Pøihlašovací údaje: hesla a klíèe SSH">
+		<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Pøenosy">
+		<param name="Name" value="Dialog prùbìhu pøenosu">
+		<param name="Local" value="hh\pages\dlgboxes_transfer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Pøipojení">
+		<param name="Name" value="Pøipojení k serveru">
+		<param name="Local" value="hh\pages\using_connecting.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SCP">
+		<param name="Name" value="Pøipojení k serveru">
+		<param name="Local" value="hh\pages\using_connecting.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="sftp-server">
+		<param name="Name" value="Pøíkazy na serveru a sudo">
+		<param name="Local" value="hh\pages\using_commands.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Soukromý klíè">
+		<param name="Name" value="Pøihlašovací údaje: hesla a klíèe SSH">
+		<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="ssh-keygen">
+		<param name="Name" value="Pøihlašovací údaje: hesla a klíèe SSH">
+		<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="sudo">
+		<param name="Name" value="Pøíkazy na serveru a sudo">
+		<param name="Local" value="hh\pages\using_commands.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Uložená pøipojení">
+		<param name="Name" value="Pøipojení k serveru">
+		<param name="Local" value="hh\pages\using_connecting.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Známí hostitelé (known_hosts)">
+		<param name="Name" value="Ovìøení klíèe serveru">
+		<param name="Local" value="hh\pages\credentials_hostkey.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Øešení potíží">
+		<param name="Name" value="Øešení potíží">
+		<param name="Local" value="hh\pages\troubleshooting.htm">
+		</OBJECT>
+</UL>
+</BODY></HTML>

@@ -596,6 +596,12 @@ INT_PTR CALLBACK ConnectDlgProc(HWND HWindow, UINT uMsg, WPARAM wParam, LPARAM l
     {
         switch (LOWORD(wParam))
         {
+        case IDHELP:
+        {
+            SalamanderGeneral->OpenHtmlHelp(HWindow, HHCDisplayContext, IDD_CONNECT, FALSE);
+            return TRUE;
+        }
+
         case IDC_PWDEYE:
         {
             // toggle password visibility (stars <-> readable)
@@ -973,6 +979,9 @@ INT_PTR CALLBACK ConnectDlgProc(HWND HWindow, UINT uMsg, WPARAM wParam, LPARAM l
         }
         break;
     }
+    case WM_HELP: // F1
+        SalamanderGeneral->OpenHtmlHelp(HWindow, HHCDisplayContext, IDD_CONNECT, FALSE);
+        return TRUE;
     case WM_WINDOWPOSCHANGED:
         SftpFlushDWMForInteractiveMove(reinterpret_cast<const WINDOWPOS*>(lParam));
         break;

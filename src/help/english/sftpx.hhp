@@ -1,0 +1,42 @@
+[OPTIONS]
+Auto Index=Yes
+Compatibility=1.1 or later
+Compiled file=sftpx.chm
+Contents file=sftpx.hhc
+Default Window=$global_ssdefault
+Default topic=hh\pages\introduction_intro.htm
+Display compile progress=No
+Full-text search=Yes
+Index file=sftpx.hhk
+Language=0x409 English (United States)
+Title=SFTPX Plugin Help
+
+[WINDOWS]
+$global_ssdefault=,"salamand.chm::\salamand.hhc","sftpx.hhk","hh\pages\introduction_intro.htm","hh\pages\introduction_intro.htm",,,,"Web Help",0x3520,,0x180e,,,,,,,,0
+
+[FILES]
+hh\salamander_help.css
+hh\salamander_help_shared.css
+hh\pages\introduction_intro.htm
+hh\pages\using_connecting.htm
+hh\pages\credentials_guide.htm
+hh\pages\credentials_hostkey.htm
+hh\pages\using_files.htm
+hh\pages\using_commands.htm
+hh\pages\dlgboxes_connect.htm
+hh\pages\dlgboxes_transfer.htm
+hh\pages\dlgboxes_conflict.htm
+hh\pages\troubleshooting.htm
+hh\pages\about.htm
+
+[ALIAS]
+IDH_INTRO=hh\pages\introduction_intro.htm
+IDD_CONNECT=hh\pages\dlgboxes_connect.htm
+IDD_TRANSFERDLG=hh\pages\dlgboxes_transfer.htm
+IDD_CONFLICTDLG=hh\pages\dlgboxes_conflict.htm
+
+[MAP]
+#include "..\..\sftp.rh2"
+#include "..\..\lang\lang.rh"
+
+[INFOTYPES]

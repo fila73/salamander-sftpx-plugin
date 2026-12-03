@@ -1,0 +1,70 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD>
+<BODY>
+<OBJECT type="text/site properties">
+	<param name="Window Styles" value="0x800027">
+</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Introduction">
+	</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Introducing SFTPX">
+			<param name="Local" value="hh\pages\introduction_intro.htm">
+		</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Using SFTPX">
+	</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Connecting to a Server">
+			<param name="Local" value="hh\pages\using_connecting.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Credentials: Passwords and SSH Keys">
+			<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Host Key Verification">
+			<param name="Local" value="hh\pages\credentials_hostkey.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Working with Files">
+			<param name="Local" value="hh\pages\using_files.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Server Commands and sudo">
+			<param name="Local" value="hh\pages\using_commands.htm">
+		</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Dialog Boxes">
+	</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Login Dialog">
+			<param name="Local" value="hh\pages\dlgboxes_connect.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Transfer Progress Dialog">
+			<param name="Local" value="hh\pages\dlgboxes_transfer.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="File Conflict Dialog">
+			<param name="Local" value="hh\pages\dlgboxes_conflict.htm">
+		</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Troubleshooting">
+		<param name="Local" value="hh\pages\troubleshooting.htm">
+	</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="About">
+		<param name="Local" value="hh\pages\about.htm">
+	</OBJECT>
+</BODY></HTML>
