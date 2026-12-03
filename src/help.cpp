@@ -141,6 +141,8 @@ BOOL OpenPluginHelp(HWND parent, UINT contextID)
         return FALSE;
     }
 
+    // ">main": the plugin's own window type from the .hhp (own TOC), not the host's shared $global_ssdefault
+    chmPath += L">main";
     HWND owner = SalamanderGeneral->GetMainWindowHWND();
     HWND helpWnd = NULL;
     if (contextID != 0)
