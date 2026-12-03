@@ -1053,6 +1053,8 @@ CPluginInterface::Connect(HWND parent, CSalamanderConnectAbstract* salamander)
 
     salamander->AddMenuItem(-1, NULL, 0, 0, FALSE, 0, 0, MENU_SKILLLEVEL_ALL); // separator
     salamander->AddMenuItem(-1, "&Disconnect", 0, MENUCMD_DISCONNECT_ACTIVE, FALSE, MENU_EVENT_TRUE, MENU_EVENT_THIS_PLUGIN_FS, MENU_SKILLLEVEL_ALL);
+    salamander->AddMenuItem(-1, NULL, 0, 0, FALSE, 0, 0, MENU_SKILLLEVEL_ALL); // separator
+    salamander->AddMenuItem(-1, LoadStr(IDS_MENU_HELP), 0, MENUCMD_HELP, FALSE, MENU_EVENT_TRUE, 0, MENU_SKILLLEVEL_ALL);
 #endif // !defined(ENABLE_DYNAMICMENUEXT)
 
     CGUIIconListAbstract* iconList = SalamanderGUI->CreateIconList();

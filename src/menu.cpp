@@ -201,6 +201,10 @@ CPluginInterfaceForMenuExt::ExecuteMenuItem(CSalamanderForOperationsAbstract* sa
         return TRUE;
     }
 
+    case MENUCMD_HELP:
+        SalamanderGeneral->OpenHtmlHelp(parent, HHCDisplayTOC, 0, FALSE);
+        return FALSE;
+
     case MENUCMD_SHOWTRANSFERS:
     {
         // 1. Try active panel
@@ -904,8 +908,8 @@ CPluginInterfaceForMenuExt::ExecuteMenuItem(CSalamanderForOperationsAbstract* sa
 BOOL WINAPI
 CPluginInterfaceForMenuExt::HelpForMenuItem(HWND parent, int id)
 {
-    // every plugin menu item opens the introduction topic of the plugin help
-    SalamanderGeneral->OpenHtmlHelp(parent, HHCDisplayContext, IDH_INTRO, FALSE);
+    // F1 on a plugin menu item: open the plugin help (table of contents)
+    SalamanderGeneral->OpenHtmlHelp(parent, HHCDisplayTOC, 0, FALSE);
     return TRUE;
 }
 
