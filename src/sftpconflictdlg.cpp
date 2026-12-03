@@ -203,7 +203,7 @@ INT_PTR CSftpConflictDlg::DialogProc(UINT uMsg, WPARAM wParam, LPARAM lParam)
         {
             if (SalamanderGeneral != NULL)
             {
-                SalamanderGeneral->OpenHtmlHelp(HWindow, HHCDisplayContext, IDD_CONFLICTDLG, FALSE);
+                OpenPluginHelp(HWindow, IDD_CONFLICTDLG);
             }
             return TRUE;
         }

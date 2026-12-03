@@ -534,8 +534,7 @@ CPluginInterfaceAbstract* WINAPI SalamanderPluginEntry(CSalamanderPluginEntryAbs
     // obtain the interface providing customized Windows controls used in Salamander
     SalamanderGUI = salamander->GetSalamanderGUI();
 
-    // configure the help file name
-    SalamanderGeneral->SetHelpFileName("sftpx.chm");
+    // help: sftpx.chm is located and opened by OpenPluginHelp() (help.cpp), not by the host
 
     //  BYTE c = SalamanderGeneral->GetUserDefaultCharset();
 
@@ -1038,13 +1037,13 @@ CPluginInterface::Connect(HWND parent, CSalamanderConnectAbstract* salamander)
     CALL_STACK_MESSAGE1("CPluginInterface::Connect(,)");
 
 #if !defined(ENABLE_DYNAMICMENUEXT)
-    salamander->AddMenuItem(-1, "&Execute (server)", 0, MENUCMD_EXECUTEFILE, FALSE,
+    salamander->AddMenuItem(-1, LoadStr(IDS_MENU_EXECUTE_SERVER), 0, MENUCMD_EXECUTEFILE, FALSE,
                             MENU_EVENT_TRUE, MENU_EVENT_THIS_PLUGIN_FS | MENU_EVENT_FILE_FOCUSED, MENU_SKILLLEVEL_ALL);
-    salamander->AddMenuItem(-1, "&Edit File (server)", SALHOTKEY(VK_F4, 0), MENUCMD_EDITFILE, FALSE,
+    salamander->AddMenuItem(-1, LoadStr(IDS_MENU_EDITFILE), SALHOTKEY(VK_F4, 0), MENUCMD_EDITFILE, FALSE,
                             MENU_EVENT_TRUE, MENU_EVENT_THIS_PLUGIN_FS | MENU_EVENT_FILE_FOCUSED, MENU_SKILLLEVEL_ALL);
-    salamander->AddMenuItem(-1, "Calculate &Size (server)", SALHOTKEY(VK_F10, HOTKEYF_CONTROL | HOTKEYF_SHIFT), MENUCMD_CALCSIZE, FALSE,
+    salamander->AddMenuItem(-1, LoadStr(IDS_MENU_CALCSIZE), SALHOTKEY(VK_F10, HOTKEYF_CONTROL | HOTKEYF_SHIFT), MENUCMD_CALCSIZE, FALSE,
                             MENU_EVENT_TRUE, MENU_EVENT_THIS_PLUGIN_FS, MENU_SKILLLEVEL_ALL);
-    salamander->AddMenuItem(-1, "S&ynchronize Directory...", 0, MENUCMD_SYNC, FALSE,
+    salamander->AddMenuItem(-1, LoadStr(IDS_MENU_SYNC), 0, MENUCMD_SYNC, FALSE,
                             MENU_EVENT_TRUE, MENU_EVENT_THIS_PLUGIN_FS, MENU_SKILLLEVEL_ALL);
     salamander->AddMenuItem(-1, LoadStr(IDS_MENU_SHOWTRANSFERS), 0,
                             MENUCMD_SHOWTRANSFERS, FALSE,
@@ -1052,7 +1051,7 @@ CPluginInterface::Connect(HWND parent, CSalamanderConnectAbstract* salamander)
 
 
     salamander->AddMenuItem(-1, NULL, 0, 0, FALSE, 0, 0, MENU_SKILLLEVEL_ALL); // separator
-    salamander->AddMenuItem(-1, "&Disconnect", 0, MENUCMD_DISCONNECT_ACTIVE, FALSE, MENU_EVENT_TRUE, MENU_EVENT_THIS_PLUGIN_FS, MENU_SKILLLEVEL_ALL);
+    salamander->AddMenuItem(-1, LoadStr(IDS_MENU_DISCONNECT), 0, MENUCMD_DISCONNECT_ACTIVE, FALSE, MENU_EVENT_TRUE, MENU_EVENT_THIS_PLUGIN_FS, MENU_SKILLLEVEL_ALL);
     salamander->AddMenuItem(-1, NULL, 0, 0, FALSE, 0, 0, MENU_SKILLLEVEL_ALL); // separator
     salamander->AddMenuItem(-1, LoadStr(IDS_MENU_HELP), 0, MENUCMD_HELP, FALSE, MENU_EVENT_TRUE, 0, MENU_SKILLLEVEL_ALL);
 #endif // !defined(ENABLE_DYNAMICMENUEXT)

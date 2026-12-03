@@ -598,7 +598,7 @@ INT_PTR CALLBACK ConnectDlgProc(HWND HWindow, UINT uMsg, WPARAM wParam, LPARAM l
         {
         case IDHELP:
         {
-            SalamanderGeneral->OpenHtmlHelp(HWindow, HHCDisplayContext, IDD_CONNECT, FALSE);
+            OpenPluginHelp(HWindow, IDD_CONNECT);
             return TRUE;
         }
 
@@ -980,7 +980,7 @@ INT_PTR CALLBACK ConnectDlgProc(HWND HWindow, UINT uMsg, WPARAM wParam, LPARAM l
         break;
     }
     case WM_HELP: // F1
-        SalamanderGeneral->OpenHtmlHelp(HWindow, HHCDisplayContext, IDD_CONNECT, FALSE);
+        OpenPluginHelp(HWindow, IDD_CONNECT);
         return TRUE;
     case WM_WINDOWPOSCHANGED:
         SftpFlushDWMForInteractiveMove(reinterpret_cast<const WINDOWPOS*>(lParam));

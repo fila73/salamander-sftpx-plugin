@@ -12,7 +12,7 @@ Language=0x409 English (United States)
 Title=SFTPX Plugin Help
 
 [WINDOWS]
-$global_ssdefault=,"salamand.chm::\salamand.hhc","sftpx.hhk","hh\pages\introduction_intro.htm","hh\pages\introduction_intro.htm",,,,"Web Help",0x3520,,0x180e,,,,,,,,0
+$global_ssdefault=,"sftpx.hhc","sftpx.hhk","hh\pages\introduction_intro.htm","hh\pages\introduction_intro.htm",,,,"Web Help",0x3520,,0x180e,,,,,,,,0
 
 [FILES]
 hh\salamander_help.css
@@ -30,7 +30,6 @@ hh\pages\troubleshooting.htm
 hh\pages\about.htm
 
 [ALIAS]
-IDH_INTRO=hh\pages\introduction_intro.htm
 IDD_CONNECT=hh\pages\dlgboxes_connect.htm
 IDD_TRANSFERDLG=hh\pages\dlgboxes_transfer.htm
 IDD_CONFLICTDLG=hh\pages\dlgboxes_conflict.htm

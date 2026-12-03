@@ -179,8 +179,10 @@ CPluginInterfaceForMenuExt::ExecuteMenuItem(CSalamanderForOperationsAbstract* sa
         char localDir[MAX_PATH] = "";
         BROWSEINFO bi;
         memset(&bi, 0, sizeof(bi));
+        char browseTitle[300];
+        lstrcpyn(browseTitle, LoadStr(IDS_SYNC_SELECTDIR), 300);
         bi.hwndOwner = parent;
-        bi.lpszTitle = "Select a local directory for synchronization:";
+        bi.lpszTitle = browseTitle;
         bi.ulFlags = BIF_RETURNONLYFSDIRS | BIF_NEWDIALOGSTYLE;
         LPITEMIDLIST pidl = SHBrowseForFolder(&bi);
         if (pidl == NULL)
@@ -189,12 +191,10 @@ CPluginInterfaceForMenuExt::ExecuteMenuItem(CSalamanderForOperationsAbstract* sa
         CoTaskMemFree(pidl);
         if (localDir[0] == 0)
             return TRUE;
-        int r = SalamanderGeneral->SalMessageBox(parent,
-                                                 "Synchronization direction:\n\n"
-                                                 "Yes = Download (server -> PC)\n"
-                                                 "No = Upload (PC -> server)\n"
-                                                 "Cancel = abort",
-                                                 "Directory synchronization", MB_YESNOCANCEL | MB_ICONQUESTION);
+        char syncText[500];
+        lstrcpyn(syncText, LoadStr(IDS_SYNC_DIRECTION), 500);
+        int r = SalamanderGeneral->SalMessageBox(parent, syncText, LoadStr(IDS_SYNC_TITLE),
+                                                 MB_YESNOCANCEL | MB_ICONQUESTION);
         if (r == IDCANCEL)
             return TRUE;
         SftpSyncDir(parent, fs, remoteDir, localDir, r == IDYES ? 0 : 1);
@@ -202,7 +202,7 @@ CPluginInterfaceForMenuExt::ExecuteMenuItem(CSalamanderForOperationsAbstract* sa
     }
 
     case MENUCMD_HELP:
-        SalamanderGeneral->OpenHtmlHelp(parent, HHCDisplayTOC, 0, FALSE);
+        OpenPluginHelp(parent);
         return FALSE;
 
     case MENUCMD_SHOWTRANSFERS:
@@ -909,7 +909,7 @@ BOOL WINAPI
 CPluginInterfaceForMenuExt::HelpForMenuItem(HWND parent, int id)
 {
     // F1 on a plugin menu item: open the plugin help (table of contents)
-    SalamanderGeneral->OpenHtmlHelp(parent, HHCDisplayTOC, 0, FALSE);
+    OpenPluginHelp(parent);
     return TRUE;
 }
 

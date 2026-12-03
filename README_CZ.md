@@ -120,7 +120,7 @@ Vše se vyjednává automaticky dle možností serveru:
 ### Zdroje a sestavení
 | Soubor | Účel |
 |--------|------|
-| `lang/lang.rc`, `lang.rc2`, `lang.rh` | Dialogy, textové řetězce a překlady kompilované do `.slg`. |
+| `lang/lang_en.rc` + `lang.rc2`, `lang/lang_cs.rc` + `lang_cs.rc2`, `lang.rh` | Dialogy, textové řetězce a překlady kompilované do `.slg`. |
 | `res/fs.ico`, `dir.ico`, `file.ico` | Ikony pluginu a dialogů. |
 | `versinfo.rh2` | Informace o verzi a copyrightu. |
 | `vcxproj/sftp.vcxproj` | Projektový soubor pro Microsoft Visual Studio (MSBuild). |
@@ -139,7 +139,7 @@ Výstup je v `build\Release_x64\` (`sftpx.spl`, `lang\english.slg`, `lang\czech.
 
 ### Verze
 
-Aktuální vydání je **2.2.0**. Verze se nastavuje v `srcersinfo.rh2` (`VERSINFO_MAJOR`/`MINORA`/`MINORB`) a zobrazuje se jako `2.2.0 (x64)` ve vlastnostech souboru `sftpx.spl` i ve správci pluginů Open Salamandera.
+Aktuální vydání je **2.2.0**. Verze se nastavuje v `src\versinfo.rh2` (`VERSINFO_MAJOR`/`MINORA`/`MINORB`) a zobrazuje se jako `2.2.0 (x64)` ve vlastnostech souboru `sftpx.spl` i ve správci pluginů Open Salamandera.
 
 ### Sestavení nápovědy
 
@@ -149,18 +149,25 @@ Nápověda (anglická a česká) je v `src\help\english` a `src\help\czech` (pro
 src\help\compile.bat
 ```
 
-Potřebuje HTML Help Workshop (`hhc.exe` v `%ProgramFiles(x86)%\HTML Help Workshop` nebo `%LOCALAPPDATA%\Programs\HTML Help Workshop`) a vytvoří `build\Release_x64\help\english\sftpx.chm` a `build\Release_x64\help\czech\sftpx.chm`. Soubory `.chm` jsou výstup sestavení a do repozitáře se neukládají. Plugin otevírá nápovědu přes `OpenHtmlHelp` a `SetHelpFileName("sftpx.chm")`; Open Salamander ji hledá ve vlastní složce `help\<jazyk>\` (jazyk se bere z aktivního `.slg`, záložně `english`). Nápovědu otevře tlačítko Nápověda v přihlašovacím dialogu (a klávesa F1).
+Potřebuje HTML Help Workshop (`hhc.exe` v `%ProgramFiles(x86)%\HTML Help Workshop` nebo `%LOCALAPPDATA%\Programs\HTML Help Workshop`) a vytvoří `build\Release_x64\help\english\sftpx.chm` a `build\Release_x64\help\czech\sftpx.chm`. Soubory `.chm` jsou výstup sestavení a do repozitáře se neukládají. Plugin nápovědu hledá a otevírá sám (`src\help.cpp`, `HtmlHelpW` z `hhctrl.ocx`), ne přes hostitelovo `OpenHtmlHelp`. Jazyk určí podle jazykového modulu, který načetl (`czech.slg` znamená `czech`, cokoli jiného `english`), a otevře první existující soubor z tohoto seznamu:
+
+1. `<složka pluginu>\help\<jazyk>\sftpx.chm`
+2. `<složka pluginu>\help\english\sftpx.chm`
+3. `<složka Open Salamandera>\help\<jazyk>\sftpx.chm`
+4. `<složka Open Salamandera>\help\english\sftpx.chm`
+
+Pokud žádný neexistuje, plugin zobrazí hlášení se složkou, kde soubor očekává (bod 1). Nápovědu otevře položka Nápověda v nabídce pluginu, F1 na položce nabídky pluginu a tlačítko Nápověda / F1 v přihlašovacím dialogu a v dialogu konfliktu souborů.
 
 ### Struktura instalačního balíčku
 
 ```
-sftpx  sftpx.spl
-  lang\english.slg, czech.slg
-  help\english\sftpx.chm, help\czech\sftpx.chm
-  README.md, README_CZ.md, LICENSE
+sftpx\sftpx.spl
+sftpx\lang\english.slg, sftpx\lang\czech.slg
+sftpx\help\english\sftpx.chm, sftpx\help\czech\sftpx.chm
+sftpx\README.md, README_CZ.md, LICENSE
 ```
 
-Složku `sftpx` zkopírujte do složky `plugins` Open Salamandera a obsah `sftpx\help\english` a `sftpx\help\czech` sloučte do složek `help\english` a `help\czech` přímo v Open Salamanderu (tam `OpenHtmlHelp` soubor `.chm` hledá). Dřívější zip balíčky měly `sftpx.spl` v kořeni archivu.
+Zip vydání obsahuje složku `sftpx` přesně v tomto uspořádání; je to výstup sestavení `build\Release_x64\` po spuštění `src\help\compile.bat` (`sftpx.spl`, `lang\`, `help\`) bez `obj` a souborů `.lib`/`.exp`/`.pdb`. Složku `sftpx` zkopírujte do složky `plugins` Open Salamandera; nápověda zůstává v `plugins\sftpx\help\<jazyk>\` a do vlastní složky `help` Open Salamandera se nic kopírovat nemusí. Dřívější zip balíčky měly `sftpx.spl` v kořeni archivu.
 
 ---
 
