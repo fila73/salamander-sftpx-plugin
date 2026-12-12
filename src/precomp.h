@@ -69,6 +69,7 @@
 #include "auxtools.h"
 #include "darkmode.h"
 #include "dialogs.h"
+#include "help.h"
 #include "sftp.h"
 #include "sftp.rh"
 #include "sftp.rh2"

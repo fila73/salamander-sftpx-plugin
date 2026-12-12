@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="cs" lang="cs">
+<head>
+<title>Práce se soubory</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="../salamander_help.css" />
+<link rel="stylesheet" type="text/css" href="../salamander_help_shared.css" />
+</head>
+
+<body>
+<div id="help_page">
+<div class="header">Open Salamander: Plugins: SFTPX: Práce se soubory</div>
+<div class="page">
+<h1>Práce se soubory</h1>
+<p>Po připojení se panel chová jako běžný souborový panel:</p>
+<ul>
+<li><b>Kopírování / přesun (F5 / F6)</b> mezi serverem a místním diskem, případně mezi dvěma servery. Každý přenos běží
+na pozadí ve vlastním okně průběhu, takže můžete v panelech dál pracovat.</li>
+<li><b>Prohlížení (F3)</b> a <b>úprava (F4)</b>: soubor se stáhne do dočasné složky; po úpravě a uložení se
+automaticky nahraje zpět na server.</li>
+<li><b>Smazání (F8)</b>, <b>vytvoření adresáře (F7)</b>, <b>přejmenování</b> a <b>změna atributů</b> (oprávnění, chmod).</li>
+<li>Panel může zobrazovat sloupce oprávnění, vlastníka a skupiny.</li>
+</ul>
+<h2>Přenosy</h2>
+<p>Viz <a href="dlgboxes_transfer.htm">Dialog průběhu přenosu</a>. Přerušené přenosy SFTP lze obnovit od poslední
+pozice. Pokud cílový soubor již existuje, zobrazí se
+<a href="dlgboxes_conflict.htm">dialog konfliktu souborů</a>. Příkaz
+<b>Zobrazit přenosy...</b> v nabídce pluginu vrátí všechna skrytá okna přenosů.</p>
+<h2>Udržování spojení</h2>
+<p>Plugin pravidelně posílá pakety keepalive, aby firewally a servery nezavíraly nečinné spojení, a při ztrátě
+spojení se transparentně znovu připojí.</p>
+<h2>Synchronizace adresáře</h2>
+<p>Příkaz <b>Synchronizovat adresář...</b> v nabídce pluginu se zeptá na místní adresář a na směr
+(<b>Ano</b> = stažení ze serveru, <b>Ne</b> = nahrání na server) a potom jej synchronizuje s aktuálním adresářem
+na serveru.</p>
+</div>
+<div class="footer">&#169; 2026 Dupl3xx &amp; contributors</div>
+</div>
+</body>
+</html>

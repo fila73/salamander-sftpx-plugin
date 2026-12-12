@@ -27,7 +27,8 @@ salamander-sftpx-plugin/
 │   ├── precomp.h           # Precompiled headers se Salamander SDK
 │   └── lang/
 │       ├── lang.rh         # Společné resource ID pro jazyky
-│       └── lang.rc         # Texty a dialogy
+│       ├── lang_en.rc      # Anglické dialogy a texty (english.slg)
+│       └── lang_cs.rc      # České dialogy a texty (czech.slg)
 ├── test/                   # Unit testy pro nezávislou engine vrstvu
 ├── libcrypto-3-x64.def     # Exporty pro generování import lib Salamanderova libcrypto
 ├── README.md               # Dokumentace (EN)

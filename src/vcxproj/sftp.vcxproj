@@ -108,6 +108,7 @@
     <ClCompile Include="..\fs1.cpp" />
     <ClCompile Include="..\fs2.cpp" />
     <ClCompile Include="..\menu.cpp" />
+    <ClCompile Include="..\help.cpp" />
     <ClCompile Include="..\archiver.cpp" />
     <ClCompile Include="..\viewer.cpp" />
     <ClCompile Include="..\thumbldr.cpp" />
@@ -181,6 +182,7 @@
     <ClInclude Include="..\precomp.h" />
     <ClInclude Include="..\sftp.h" />
     <ClInclude Include="..\dialogs.h" />
+    <ClInclude Include="..\help.h" />
     <ClInclude Include="..\sftpconn.h" />
     <ClInclude Include="..\sftpglue.h" />
     <ClInclude Include="..\sftpworker.h" />

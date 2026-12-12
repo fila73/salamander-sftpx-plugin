@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>Connecting to a Server</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="../salamander_help.css" />
+<link rel="stylesheet" type="text/css" href="../salamander_help_shared.css" />
+</head>
+
+<body>
+<div id="help_page">
+<div class="header">Open Salamander: Plugins: SFTPX: Connecting to a Server</div>
+<div class="page">
+<h1>Connecting to a Server</h1>
+<p>The login dialog has a category tree on the left. The <b>Connection</b> and <b>Saved connections</b>
+pages are always shown; after you tick <b>Advanced options</b> the pages <b>Directories</b>, <b>SSH</b> and
+<b>SFTP</b> appear as well.</p>
+<h2>Connection page</h2>
+<dl>
+<dt>Host</dt><dd>Host name or IP address of the server.</dd>
+<dt>Port number</dt><dd>TCP port of the SSH server; 22 when empty.</dd>
+<dt>User name</dt><dd>The account on the server.</dd>
+<dt>Password</dt><dd>The account password. <b>If you use a private key file, this field holds the key
+passphrase instead</b> (leave it empty for a key without a passphrase). The eye button next to the field
+shows or hides the typed text.</dd>
+<dt>Private key file</dt><dd>Path to your private key; the <b>...</b> button opens a file browser. Leave it empty for
+password authentication. See <a href="credentials_guide.htm">Credentials: Passwords and SSH Keys</a>.</dd>
+<dt>Transfer protocol</dt><dd><b>SFTP</b> (default) or <b>SCP</b>.</dd>
+<dt>Allow fallback SCP</dt><dd>When the server does not provide the SFTP subsystem, the plugin automatically
+switches to SCP.</dd>
+</dl>
+<h2>Advanced pages</h2>
+<dl>
+<dt>Directories</dt><dd>Initial remote directory opened after login.</dd>
+<dt>SSH</dt><dd>Transfer compression (zlib) and the encoding of file names (Auto/UTF-8, UTF-8,
+or Off = no conversion). Ciphers and key exchange are negotiated automatically.</dd>
+<dt>SFTP</dt><dd>Custom SFTP server command (see <a href="using_commands.htm">Server Commands and sudo</a>)
+and the option to execute files with the executable (+x) permission on the server when you press Enter.</dd>
+</dl>
+<h2>Saved connections</h2>
+<p>Press <b>Save...</b> to store the current settings as a named connection. The <b>Saved connections</b>
+page lets you create (<b>New</b>), <b>Edit</b>, <b>Delete</b> and <b>Rename</b> connections, group them
+into folders (<b>New folder</b>) and mark one as default (<b>Set as default</b>). If you do not want a password stored,
+save the connection with an empty password field and type the password at each login.</p>
+<p>If both the password and the key file are empty, <b>Login</b> keeps the dialog open and moves the cursor to the
+password field.</p>
+<h2>Leaving the panel</h2>
+<p>When you change the drive in a panel that shows a server, the plugin can ask whether to
+<b>Disconnect</b>, <b>Keep</b> the connection in the background (it stays alive and can be reopened from the
+Change Drive menu), or <b>Cancel</b>. The choice can be remembered.</p>
+</div>
+<div class="footer">&#169; 2026 Dupl3xx &amp; contributors</div>
+</div>
+</body>
+</html>

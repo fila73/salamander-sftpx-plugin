@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="cs" lang="cs">
+<head>
+<title>Řešení potíží</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="../salamander_help.css" />
+<link rel="stylesheet" type="text/css" href="../salamander_help_shared.css" />
+</head>
+
+<body>
+<div id="help_page">
+<div class="header">Open Salamander: Plugins: SFTPX: Řešení potíží</div>
+<div class="page">
+<h1>Řešení potíží</h1>
+<dl>
+<dt>Ověření selhalo (Authentication failed)</dt>
+<dd>Zkontrolujte uživatelské jméno a heslo. U klíče: je veřejný klíč v <code>~/.ssh/authorized_keys</code>
+<i>tohoto</i> uživatele, je heslo ke klíči v poli <b>Heslo</b> a jsou správná oprávnění domovského adresáře (nesmí být zapisovatelný pro ostatní),
+<code>~/.ssh</code> (700) a <code>authorized_keys</code> (600)? Důvod obvykle uvádí log serveru
+(<code>journalctl -u ssh</code> nebo <code>/var/log/auth.log</code>).</dd>
+<dt>.ppk key is encrypted - enter the key passphrase in the Password field</dt>
+<dd>Zadejte heslo ke klíči do pole <b>Heslo</b>.</dd>
+<dt>Nepodporovaný typ klíče .ppk, nebo nepodporovaný Argon2</dt>
+<dd>Podporované jsou jen klíče <code>.ppk</code> typu RSA a ed25519. Exportujte klíč z PuTTYgen
+(<b>Conversions | Export OpenSSH key</b>) nebo vytvořte nový klíč.</dd>
+<dt>Ověření klíčem OpenSSH selhává</dt>
+<dd>Převeďte kopii klíče do PEM: <code>ssh-keygen -p -m PEM -f soubor_klice</code>.</dd>
+<dt>Klíč serveru se změnil (Server host key has CHANGED)</dt>
+<dd>Viz <a href="credentials_hostkey.htm">Ověření klíče serveru</a>.</dd>
+<dt>Server nepovoluje SFTP</dt>
+<dd>Zvolte protokol <b>SCP</b> nebo zaškrtněte <b>Povolit záložní SCP</b>.</dd>
+<dt>Názvy souborů s diakritikou jsou špatně</dt>
+<dd>Změňte <b>Kódování názvů souborů</b> na stránce <b>SSH</b> pokročilých voleb.</dd>
+</dl>
+</div>
+<div class="footer">&#169; 2026 Dupl3xx &amp; contributors</div>
+</div>
+</body>
+</html>

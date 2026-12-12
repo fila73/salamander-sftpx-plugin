@@ -120,7 +120,7 @@ Negotiated automatically based on server capabilities:
 ### Resources and Build Files
 | File | Purpose |
 |------|---------|
-| `lang/lang.rc`, `lang.rc2`, `lang.rh` | Dialog templates, string tables, Czech/English translations compiled into `.slg`. |
+| `lang/lang_en.rc` + `lang.rc2`, `lang/lang_cs.rc` + `lang_cs.rc2`, `lang.rh` | Dialog templates, string tables, Czech/English translations compiled into `.slg`. |
 | `res/fs.ico`, `dir.ico`, `file.ico` | Icons for filesystem and dialogs. |
 | `versinfo.rh2` | Version, copyright, and description resource header. |
 | `vcxproj/sftp.vcxproj` | Visual Studio MSBuild project file. |
@@ -136,6 +136,38 @@ MSBuild src\vcxproj\sftp.vcxproj /p:Configuration=Release /p:Platform=x64
 ```
 
 Output goes to `build\Release_x64\` (`sftpx.spl`, `lang\english.slg`, `lang\czech.slg`). The plugin is linked with the static CRT (`/MT`) and libssh2 is embedded, so it only needs `libcrypto-3-x64.dll` from Open Salamander.
+
+### Version
+
+The current release is **2.2.0**. The version is set in `src\versinfo.rh2` (`VERSINFO_MAJOR`/`MINORA`/`MINORB`) and is shown as `2.2.0 (x64)` in the file properties of `sftpx.spl` and in Open Salamander's plugin manager.
+
+### Building help
+
+The help (English and Czech) lives in `src\help\english` and `src\help\czech` (HTML Help Workshop projects `sftpx.hhp`). Compile both with
+
+```powershell
+src\help\compile.bat
+```
+
+It needs HTML Help Workshop (`hhc.exe`, found in `%ProgramFiles(x86)%\HTML Help Workshop` or `%LOCALAPPDATA%\Programs\HTML Help Workshop`) and writes `build\Release_x64\help\english\sftpx.chm` and `build\Release_x64\help\czech\sftpx.chm`. The `.chm` files are build output and are not committed. The plugin locates and opens the help itself (`src\help.cpp`, `HtmlHelpW` from `hhctrl.ocx`), not through the host's `OpenHtmlHelp`. The language is taken from the language module the plugin loaded (`czech.slg` gives `czech`, anything else `english`), and the first existing file of this list is opened:
+
+1. `<plugin folder>\help\<language>\sftpx.chm`
+2. `<plugin folder>\help\english\sftpx.chm`
+3. `<Open Salamander folder>\help\<language>\sftpx.chm`
+4. `<Open Salamander folder>\help\english\sftpx.chm`
+
+If none exists, the plugin shows a message with the folder where the file is expected (item 1). The help opens from the Help item of the plugin menu, F1 on a plugin menu item, and the Help button / F1 in the login and conflict dialogs.
+
+### Release package layout
+
+```
+sftpx\sftpx.spl
+sftpx\lang\english.slg, sftpx\lang\czech.slg
+sftpx\help\english\sftpx.chm, sftpx\help\czech\sftpx.chm
+sftpx\README.md, README_CZ.md, LICENSE
+```
+
+The release zip contains the folder `sftpx` with exactly this layout; it is the build output `build\Release_x64\` after `src\help\compile.bat` (`sftpx.spl`, `lang\`, `help\`) without `obj` and the `.lib`/`.exp`/`.pdb` files. Copy the folder `sftpx` into the `plugins` folder of Open Salamander; the help stays in `plugins\sftpx\help\<language>\` and nothing has to be copied into Open Salamander's own `help` folder. Earlier release zips had `sftpx.spl` in the zip root.
 
 ---
 

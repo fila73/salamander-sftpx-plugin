@@ -1,0 +1,70 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD>
+<BODY>
+<OBJECT type="text/site properties">
+	<param name="Window Styles" value="0x800027">
+</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Úvod">
+	</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Pøedstavení pluginu SFTPX">
+			<param name="Local" value="hh\pages\introduction_intro.htm">
+		</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Používání pluginu SFTPX">
+	</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Pøipojení k serveru">
+			<param name="Local" value="hh\pages\using_connecting.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Pøihlašovací údaje: hesla a klíèe SSH">
+			<param name="Local" value="hh\pages\credentials_guide.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Ovìøení klíèe serveru">
+			<param name="Local" value="hh\pages\credentials_hostkey.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Práce se soubory">
+			<param name="Local" value="hh\pages\using_files.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Pøíkazy na serveru a sudo">
+			<param name="Local" value="hh\pages\using_commands.htm">
+		</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Dialogová okna">
+	</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Pøihlašovací dialog">
+			<param name="Local" value="hh\pages\dlgboxes_connect.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Dialog prùbìhu pøenosu">
+			<param name="Local" value="hh\pages\dlgboxes_transfer.htm">
+		</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Dialog konfliktu souborù">
+			<param name="Local" value="hh\pages\dlgboxes_conflict.htm">
+		</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Øešení potíží">
+		<param name="Local" value="hh\pages\troubleshooting.htm">
+	</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="O pluginu">
+		<param name="Local" value="hh\pages\about.htm">
+	</OBJECT>
+</BODY></HTML>

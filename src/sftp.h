@@ -126,6 +126,7 @@ char* LoadStr(int resID);
 #define MENUCMD_SYNC 22      // synchronize directory with local
 #define MENUCMD_EXECUTEFILE 23 // execute file on server (./filename)
 #define MENUCMD_SHOWTRANSFERS 24 // show active transfers dialog
+#define MENUCMD_HELP 25 // open plugin help (contents)
 
 //
 // ****************************************************************************

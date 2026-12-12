@@ -39,3 +39,6 @@ test/*.exe
 test/*.obj
 test/*.TXT
 test/crashlog.txt
+
+# compiled help (built by src/help/compile.bat)
+*.chm

@@ -298,7 +298,7 @@ CCalcSizeProgressDlg::DialogProc(UINT uMsg, WPARAM wParam, LPARAM lParam)
 static char g_ProgressConnName[128] = "";
 
 CSftpTransferProgressDlg::CSftpTransferProgressDlg(HWND parent, CObjectOrigin origin)
-    : CCommonDialog(HLanguage, IDD_TRANSFERDLG, NULL, origin)
+    : CCommonDialog(HLanguage, IDD_TRANSFERDLG, IDD_TRANSFERDLG, NULL, origin)
 {
     CenterToWnd = parent != NULL ? parent : (SalamanderGeneral != NULL ? SalamanderGeneral->GetMainWindowHWND() : NULL);
     SyncWait = FALSE;

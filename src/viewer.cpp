@@ -162,7 +162,7 @@ HACCEL ViewerAccels = NULL; // accelerators for the viewer
 
 void WINAPI HTMLHelpCallback(HWND hWindow, UINT helpID)
 {
-    SalamanderGeneral->OpenHtmlHelp(hWindow, HHCDisplayContext, helpID, FALSE);
+    OpenPluginHelp(hWindow, helpID);
 }
 
 BOOL InitViewer()
